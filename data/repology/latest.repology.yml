@@ -1,3 +1,17 @@
+- repo: chocolatey
+  binname: cask
+  visiblename: cask (Portable)
+  version: 0.8.5
+  origversion: null
+  status: outdated
+  summary: Project management tool for Emacs
+- repo: homebrew
+  srcname: cask
+  visiblename: cask
+  version: 0.9.1
+  origversion: null
+  status: newest
+  summary: Emacs dependency management
 - repo: homebrew
   srcname: cask
   visiblename: cask
@@ -30,13 +44,6 @@
     - duthils@aur
   licenses:
     - GPL
-- repo: chocolatey
-  binname: cask
-  visiblename: cask (Portable)
-  version: 0.8.5
-  origversion: null
-  status: outdated
-  summary: Project management tool for Emacs
 - repo: freebsd
   srcname: devel/cask
   binname: cask
@@ -49,13 +56,6 @@
     - hrs@freebsd.org
   categories:
     - devel
-- repo: homebrew
-  srcname: cask
-  visiblename: cask
-  version: 0.9.1
-  origversion: null
-  status: newest
-  summary: Emacs dependency management
 - repo: macports
   srcname: devel/cask
   binname: cask
